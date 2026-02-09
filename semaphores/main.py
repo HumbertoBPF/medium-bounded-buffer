@@ -53,3 +53,4 @@ if __name__ == "__main__":
     for thread in threads:
         thread.join()
 
+    buffer.plot()
